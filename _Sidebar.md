@@ -1,5 +1,5 @@
 ## [[Home]]
 ## [[Client]]
 ## [[Geoserver]]
-## [[PostGis Database]]
+## [[PostGIS Database]]
 
