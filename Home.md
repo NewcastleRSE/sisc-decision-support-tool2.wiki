@@ -28,7 +28,9 @@ The decision maker can generate possible optimum sensor networks by selecting cr
  For the purposes of this optimisation one sensor is placed per output area at the population weighted centroid. As output areas are the most granular level of data we are using, we do not know where in each output area the residents and workers are based. Therefore, we assume them to be at the population centroid.  todo  source reference?
  
  ## How is the coverage for an output area calculated? Why does an output area have a coverage value despite not having a sensor?
+If an Output Area has a sensor, the population is considered completely covered. Neighbouring Output Areas are covered to a lesser degree, calculated using theta. The coverage for individual 
+objectives is calculated using the same principle. 
 
 ## How are the sensor networks generated?
 
- 
+Sensor networks are generated using a genetic algorithm which attempts tot identify networks that best cover the objectives. 

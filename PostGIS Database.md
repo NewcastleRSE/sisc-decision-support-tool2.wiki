@@ -1,13 +1,7 @@
+We are currently using Azure Database for PostgreSQL single server called `sisc-server` as part of the `Spatial Inequality and the Smart City` Turing Institute 
+subscription. 
 
+* server name: `sisc-server.postgres.database.azure.com`
+* admin username: `siscadmin@sisc-server`
+* database: `gisdb`
 
-## Technical description
-
-## Getting started
-
-## Data sources
-
-## Calculating density
-
-## Instructions for extending with additional Local Authorities
-
-## Instructions for extending with additional data layers

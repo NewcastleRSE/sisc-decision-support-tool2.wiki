@@ -28,10 +28,19 @@ The client is deployed to Microsoft Azure using the Turing account.
 
 A Terraform file for the deployment exists [in the cloud-infrastructure repo](https://github.com/NewcastleRSE/cloud-infrastructure/tree/master/azure/sisc) and can be used to recreate the infrastructure on Azure.
  
- Releases are created through the GitHub interface and pushed to the Azure Container Registry using a GitHub Actions workflow.
+Releases are created through the GitHub interface and pushed to the Azure Container Registry using a GitHub Actions workflow.
 
 
 ## Instructions for extending with additional Local Authorities
 
-## Instructions for extending with additional data layers
+To extend the software by adding additional Local Authorities:
+* Get data for each LA for all data layers in `.csv` form
+* Get geometry shapefile for Ouput Areas in each LA and add to database. Calculate area for each
+* Add density to each data table. Density is: percentage/Output Area are where percentage is: (number of people of that characteristic/ number of peope with that
+characteristic in whole of LA)*100
+* Add new tables to database
+* Add geometry of each Output Area to each table
+* Add new tables to GeoServer as layers (both data tables and geometry shapefiles. Add styles if required.
+* Update client
+
 
