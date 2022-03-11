@@ -35,9 +35,10 @@ Releases are created through the GitHub interface and pushed to the Azure Contai
 
 To extend the software by adding additional Local Authorities:
 * Get data for each LA for all data layers in `.csv` form
-* Get geometry shapefile for Ouput Areas in each LA and add to database. Calculate area for each
-* Add density to each data table. Density is: percentage/Output Area are where percentage is: (number of people of that characteristic/ number of peope with that
-characteristic in whole of LA)*100
+* Get geometry shapefile for Output Areas in each LA and add to database. Calculate area for each
+* Add density to each row of data table using these formula (OA=Output Area, LA=Local Authority):     
+  <img src="https://latex.codecogs.com/svg.image?percentage=(\frac{peopleInOAWithCharacteristic}{peopleInLAWithCharacteristic})*100" title="https://latex.codecogs.com/svg.image?percentage=(\frac{peopleInOAWithCharacteristic}{peopleInLAWithCharacteristic})*100" />     
+  <img src="https://latex.codecogs.com/svg.image?density=\frac{percentage}{OA&space;area}" title="https://latex.codecogs.com/svg.image?density=\frac{percentage}{OA area}" />
 * Add new tables to database
 * Add geometry of each Output Area to each table
 * Add new tables to GeoServer as layers (both data tables and geometry shapefiles. Add styles if required.
