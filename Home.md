@@ -33,4 +33,4 @@ objectives is calculated using the same principle.
 
 ## How are the sensor networks generated?
 
-Sensor networks are generated using a genetic algorithm which attempts tot identify networks that best cover the objectives. 
+Sensor networks are generated using a genetic algorithm which attempts to identify networks that best cover the objectives. 
