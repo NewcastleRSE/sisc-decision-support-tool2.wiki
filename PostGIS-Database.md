@@ -5,3 +5,4 @@ subscription.
 * admin username: `siscadmin@sisc-server`
 * database: `gisdb`
 
+The database dump file is stored in the team onedrive. 
